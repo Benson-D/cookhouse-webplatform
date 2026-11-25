@@ -2,7 +2,13 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { CardGridLoadingState, ErrorState, EmptyState, SearchIcon, SubpageHeader } from "@/common";
+import {
+  CardGridLoadingState,
+  ErrorState,
+  EmptyState,
+  SearchIcon,
+  SubpageHeader,
+} from "@/components/common";
 import { usePagination } from "@/modules/recipes/hooks/usePagination";
 import { useRecipeFilters } from "@/modules/recipes/hooks/useRecipeFilters";
 import { useRecipeList } from "@/modules/recipes/hooks/useRecipeList";

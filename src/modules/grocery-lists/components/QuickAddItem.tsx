@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type ReactNode, type SubmitEvent } from "react";
-import { CHButton } from "@/common";
+import { CHButton } from "@/components/common";
 import { useAddGroceryItem } from "../hooks/useAddGroceryItem";
 
 /**

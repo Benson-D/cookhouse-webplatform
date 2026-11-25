@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { CHSectionLabel, ErrorState, LoadingState, SubpageHeader } from "@/common";
+import { CHSectionLabel, ErrorState, LoadingState, SubpageHeader } from "@/components/common";
 import { useTapToConfirm } from "@/hooks/useTapToConfirm";
 import { useRecipe } from "./hooks/useRecipe";
 import { useFavoriteRecipe } from "./hooks/useFavoriteRecipe";

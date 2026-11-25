@@ -90,10 +90,12 @@ src/
 │   ├── utils.ts                 module-local pure helpers (added once one earns it)
 │   └── *.module.css            feature-local styles (added when Tailwind alone gets unwieldy)
 ├── modules/household/         HouseholdGate — the org gate, ahead of every feature
-├── common/                    promoted here only once 2+ modules genuinely need it
-│   ├── LoadingState.tsx, ErrorState.tsx, EmptyState.tsx
-│   ├── AppNav.tsx, ThemeToggle.tsx
-│   └── *.stories.tsx
+├── components/
+│   ├── common/                 shared building blocks — promoted here only once 2+ modules need it
+│   │   ├── CHButton/, CHSelect/, LoadingState/, ErrorState/, EmptyState/, …
+│   │   └── index.ts             the one barrel (see below)
+│   └── layout/                 the app frame — AppNav, MobileTabBar, MobileAccountPanel, ThemeToggle
+│                                used only by app/(app)/layout.tsx, so no barrel
 ├── hooks/                     shared hooks (useDebounce, etc.)
 ├── state/                     Zustand stores — still last resort, per State above
 ├── lib/                       trpc.ts, pure utils
@@ -151,26 +153,26 @@ Once a file imports two or more things from `common/` — which
 happens constantly, since every hook-consuming Screen needs a loading/error
 state plus whatever field primitives it uses — importing each by its own file
 path is pure boilerplate, so `import { CHTextInput, CHSelect } from
-"@/common"` replaces two (or more) lines with one. A single import
-from this folder stays a direct path (`@/common/AppNav`) — the
+"@/components/common"` replaces two (or more) lines with one. A single import
+from this folder stays a direct path (`@/components/common/Icons`) — the
 barrel earns its keep on 2+, not on principle. Module-local `components/`
 folders (`modules/recipes/components/`, etc.) don't get one: those are usually
 one or two named things per file for that module alone, not a shared,
 growing set the way `common/` is.
 
-**Most of `common/` is flat — `Component.tsx` beside a future
-`Component.stories.tsx` — except `CHButton/` and `CHLink/`, which are each
-their own folder** (just `CHButton/CHButton.tsx`, no local `index.ts` — the
-top-level barrel imports the file directly, `export { CHButton } from
-"./CHButton/CHButton"`, deliberately, so there's exactly one barrel in this
-folder rather than a barrel-of-a-barrel per component). That's a deliberate
-per-component exception, not a partial migration left unfinished: each gets
-its own copy of its Tailwind constants rather than sharing one file, on the
-principle that a common component should be manageable in isolation,
-including deleting or editing one without reasoning about who else reads its
-internals. Whether
-this becomes the default for every component here, or stays scoped to the two
-that prompted it, is still open.
+**`components/common/` vs. `components/layout/`.** `common/` is for
+building blocks shared across modules; `layout/` is the app frame, used once
+by the route layout. Keeping the frame out of `common/` keeps `common/`'s
+"2+ modules need it" rule honest. Icons stay in `common/`, since the landing
+page uses them too.
+
+**Each component in `common/` is its own folder** — `CHButton/CHButton.tsx`
+beside its `CHButton.stories.tsx`, no local `index.ts`. The top-level barrel
+imports the file directly (`export { CHButton } from "./CHButton/CHButton"`),
+so there's exactly one barrel rather than one per component. Each component
+keeps its own Tailwind constants rather than sharing a file, so one can be
+edited or deleted without reasoning about who else reads its internals. The
+icon files (`Icons.tsx`, `TabBarIcons.tsx`) are the only flat files left.
 
 **Extract dense logic into a util, not a growing component or hook** — same
 rule as the backend's `lib/`: pure, no React, no tRPC, directly testable. A
@@ -263,7 +265,7 @@ across modules (`CHButton`, `CHLink`, `CHSelect`, `CHTextInput`, `CHFormField`,
 `EmptyState`, `ErrorState`, `LoadingState`) — the concrete payoff of the
 props-in/JSX-out rule above, not a separate initiative, since these need no
 `tRPC` mock, no `QueryClientProvider`, no Clerk provider to render, just the
-props. `.storybook/main.ts`'s `stories` glob is scoped to `src/common/**` for
+props. `.storybook/main.ts`'s `stories` glob is scoped to `src/components/common/**` for
 the same reason — a module-local component wanting a story isn't a signal to
 widen the glob on its own; that's the same rule-of-three logic this project
 already applies to promoting a component to `common/` in the first place.

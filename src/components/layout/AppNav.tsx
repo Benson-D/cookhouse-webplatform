@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { OrganizationSwitcher, UserButton } from "@clerk/nextjs";
 import { ThemeToggle } from "./ThemeToggle";
 import { MobileAccountPanel } from "./MobileAccountPanel";
-import { HouseIcon } from "./Icons";
+import { HouseIcon } from "@/components/common/Icons";
 
 export const NAV_LINKS = [
   { href: "/recipes", label: "Recipes" },

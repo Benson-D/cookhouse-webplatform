@@ -1,7 +1,7 @@
 "use client";
 
 import { Show, SignInButton, SignUpButton } from "@clerk/nextjs";
-import { CHButton, CHLink, CartIcon, PotIcon, ReceiptIcon } from "@/common";
+import { CHButton, CHLink, CartIcon, PotIcon, ReceiptIcon } from "@/components/common";
 import { placeholderGradient } from "@/modules/recipes/utils/placeholder";
 
 const cardClasses =

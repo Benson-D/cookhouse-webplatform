@@ -1,6 +1,6 @@
 "use client";
 
-import { InfoIcon } from "@/common";
+import { InfoIcon } from "@/components/common";
 
 /** Hover explainer for the Method field's section-heading feature — nothing else in the form hints it exists. */
 export function MethodHint() {

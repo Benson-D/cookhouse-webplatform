@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useFormContext } from "react-hook-form";
-import { CHDecimalField, CHSelect, CHTextInput, UnitPicker } from "@/common";
+import { CHDecimalField, CHSelect, CHTextInput, UnitPicker } from "@/components/common";
 import { useCreatableSelect } from "@/hooks/useCreatableSelect";
 import { useIngredientSearchPicker } from "@/hooks/useIngredientSearchPicker";
 import { cn } from "@/lib/cn";

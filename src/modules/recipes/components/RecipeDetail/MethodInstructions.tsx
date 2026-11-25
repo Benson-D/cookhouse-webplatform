@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import { CHSectionLabel } from "@/common";
+import { CHSectionLabel } from "@/components/common";
 import { formatTimer, groupByHeading, type Instruction } from "../../utils/instructions";
 
 /**

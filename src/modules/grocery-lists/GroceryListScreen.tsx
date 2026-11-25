@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useSyncExternalStore } from "react";
-import { EmptyState, ErrorState, LoadingState } from "@/common";
+import { EmptyState, ErrorState, LoadingState } from "@/components/common";
 import { useGroceryList } from "./hooks/useGroceryList";
 import { useCheckGroceryItem } from "./hooks/useCheckGroceryItem";
 import { useRemoveGroceryItem } from "./hooks/useRemoveGroceryItem";

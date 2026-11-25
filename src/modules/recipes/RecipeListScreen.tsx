@@ -1,6 +1,6 @@
 "use client";
 
-import { CardGridLoadingState, EmptyState, ErrorState } from "@/common";
+import { CardGridLoadingState, EmptyState, ErrorState } from "@/components/common";
 import { usePagination } from "./hooks/usePagination";
 import { useRecipeFilters } from "./hooks/useRecipeFilters";
 import { useRecipeList } from "./hooks/useRecipeList";

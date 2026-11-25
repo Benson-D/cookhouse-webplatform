@@ -1,4 +1,4 @@
-import { TagBadge } from "@/common";
+import { TagBadge } from "@/components/common";
 import { formatDuration, formatTotalTime } from "../../utils/recipeMeta";
 import type { RecipeDetail } from "../../types";
 

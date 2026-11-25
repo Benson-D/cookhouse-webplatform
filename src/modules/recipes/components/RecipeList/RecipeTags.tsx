@@ -1,6 +1,6 @@
 "use client";
 
-import { TagChip } from "@/common";
+import { TagChip } from "@/components/common";
 import { formatCookTimeFilter } from "../../utils/cookTime";
 import type { Tag } from "../../types";
 

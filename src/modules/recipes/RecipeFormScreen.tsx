@@ -4,7 +4,7 @@ import { useMemo } from "react";
 import { useRouter } from "next/navigation";
 import { FormProvider, useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { ErrorState, LoadingState } from "@/common";
+import { ErrorState, LoadingState } from "@/components/common";
 import { useRecipe } from "./hooks/useRecipe";
 import { useSaveRecipe } from "./hooks/useSaveRecipe";
 import { useUnits } from "@/hooks/useIngredientSearchPicker";

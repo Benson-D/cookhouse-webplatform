@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ExpandRow } from "@/common";
+import { ExpandRow } from "@/components/common";
 import { formatCurrency } from "../utils";
 import type { SpendBarRow } from "../types";
 

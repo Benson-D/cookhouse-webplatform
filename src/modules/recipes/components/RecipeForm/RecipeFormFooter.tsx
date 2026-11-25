@@ -1,4 +1,4 @@
-import { CHButton } from "@/common";
+import { CHButton } from "@/components/common";
 
 /** Save error, then Cancel/Save — the form's one exit and one commit action. */
 export function RecipeFormFooter({

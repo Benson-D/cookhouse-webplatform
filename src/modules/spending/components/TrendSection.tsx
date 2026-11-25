@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CHSectionLabel, ExpandRow } from "@/common";
+import { CHSectionLabel, ExpandRow } from "@/components/common";
 import { TrendChart } from "./TrendChart";
 import { TopItemsList } from "./TopItemsList";
 import { formatCurrency, formatMonthLong } from "../utils";

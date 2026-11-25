@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { CHButton } from "@/common";
+import { CHButton } from "@/components/common";
 
 export function ReceiptScanFooter({
   itemCount,

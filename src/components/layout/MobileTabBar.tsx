@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { NAV_LINKS } from "./AppNav";
-import { CartIcon, PotIcon, ReceiptIcon } from "./TabBarIcons";
+import { CartIcon, PotIcon, ReceiptIcon } from "@/components/common/TabBarIcons";
 
 type IconProps = { className?: string };
 

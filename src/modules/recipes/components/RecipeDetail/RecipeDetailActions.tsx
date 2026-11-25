@@ -1,4 +1,4 @@
-import { CHButton, CHLink } from "@/common";
+import { CHButton, CHLink } from "@/components/common";
 import { DeleteRecipeLink } from "./DeleteRecipeLink";
 
 /** The recipe's mutating actions — add to list, favorite, edit, delete — plus feedback for the add-to-list action. */

@@ -1,7 +1,7 @@
 "use client";
 
 import { Popover, PopoverButton, PopoverPanel } from "@headlessui/react";
-import { CHButton } from "@/common";
+import { CHButton } from "@/components/common";
 import { FilterPanel } from "./FilterPanel";
 import type { Tag } from "../../types";
 

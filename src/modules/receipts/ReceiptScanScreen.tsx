@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { CHSectionLabel, CHSelect, ErrorState, SubpageHeader } from "@/common";
+import { CHSectionLabel, CHSelect, ErrorState, SubpageHeader } from "@/components/common";
 import { useCreatableSelect } from "@/hooks/useCreatableSelect";
 import { useStoreSearchPicker } from "@/hooks/useStoreSearchPicker";
 import { useReceiptScan } from "./hooks/useReceiptScan";

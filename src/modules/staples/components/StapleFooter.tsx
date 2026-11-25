@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CHButton, CHSelect } from "@/common";
+import { CHButton, CHSelect } from "@/components/common";
 import { useIngredientSearchPicker } from "@/hooks/useIngredientSearchPicker";
 import { useCreatableSelect } from "@/hooks/useCreatableSelect";
 import { FREQUENCY_OPTIONS } from "../utils";

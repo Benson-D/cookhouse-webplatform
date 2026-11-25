@@ -1,7 +1,7 @@
 "use client";
 
 import { useOrganization } from "@clerk/nextjs";
-import { CHButton, CHLink } from "@/common";
+import { CHButton, CHLink } from "@/components/common";
 import { cn } from "@/lib/cn";
 import { useTapToConfirm } from "@/hooks/useTapToConfirm";
 import { formatStartedDay } from "../utils";

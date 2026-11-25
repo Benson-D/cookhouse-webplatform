@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { AppNav } from "@/common/AppNav";
-import { MobileTabBar } from "@/common/MobileTabBar";
+import { AppNav } from "@/components/layout/AppNav";
+import { MobileTabBar } from "@/components/layout/MobileTabBar";
 import { HouseholdGate } from "@/modules/household/HouseholdGate";
 
 /**

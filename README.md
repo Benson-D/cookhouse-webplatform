@@ -36,8 +36,10 @@ management, image upload, receipt scanning, and spending reports.
 - `src/modules/<domain>/` — one folder per feature, each split into a
   `Screen`, presentational `components/`, and `hooks/` that own the tRPC
   calls.
-- `src/common/` — shared components, promoted once a second
+- `src/components/common/` — shared components, promoted once a second
   module needs one.
+- `src/components/layout/` — the app frame (nav, mobile tab bar, theme
+  toggle), used only by the route layout.
 - `src/app/` — routes only, no logic.
 - Types are inferred from the backend's published `@cookhouse/api-contract`
   package, never hand-written.

@@ -1,4 +1,4 @@
-import { CHSectionLabel } from "@/common";
+import { CHSectionLabel } from "@/components/common";
 import type { Tag } from "../../types";
 import { groupTagsByType, labelForTagGroup } from "../../utils/tags";
 import { TruncatedTagGroup } from "../RecipeList/FilterPanel";

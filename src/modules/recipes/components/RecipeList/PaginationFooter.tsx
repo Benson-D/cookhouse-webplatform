@@ -1,4 +1,4 @@
-import { CHButton } from "@/common";
+import { CHButton } from "@/components/common";
 
 /** Paging is offset-based and capped server-side, so the footer can state a real total rather than an endless scroll. */
 export function PaginationFooter({

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CHSectionLabel, TagChip } from "@/common";
+import { CHSectionLabel, TagChip } from "@/components/common";
 import { formatCategory, formatStoreName, storeBreakdownRows } from "../utils";
 import type { StoreSpend } from "../types";
 import { StoreChart } from "./StoreChart";

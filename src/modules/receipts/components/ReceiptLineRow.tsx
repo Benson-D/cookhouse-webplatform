@@ -1,6 +1,6 @@
 "use client";
 
-import { CHSelect, CHTextInput, TagBadge } from "@/common";
+import { CHSelect, CHTextInput, TagBadge } from "@/components/common";
 import { useCreatableSelect } from "@/hooks/useCreatableSelect";
 import { useIngredientSearchPicker } from "@/hooks/useIngredientSearchPicker";
 import { resolveAsFreeText } from "../utils";

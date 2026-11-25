@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CHLink, CHSectionLabel, EmptyState, ErrorState } from "@/common";
+import { CHLink, CHSectionLabel, EmptyState, ErrorState } from "@/components/common";
 import { useSpendingRange } from "./hooks/useSpendingRange";
 import { useSpendingSummary } from "./hooks/useSpendingSummary";
 import { useSpendingTrend } from "./hooks/useSpendingTrend";

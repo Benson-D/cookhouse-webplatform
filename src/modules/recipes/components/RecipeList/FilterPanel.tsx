@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CHSectionLabel, ExpandRow, TagChip } from "@/common";
+import { CHSectionLabel, ExpandRow, TagChip } from "@/components/common";
 import { COOK_TIME_OPTIONS } from "../../utils/cookTime";
 import { groupTagsByType, labelForTagGroup } from "../../utils/tags";
 import type { Tag } from "../../types";

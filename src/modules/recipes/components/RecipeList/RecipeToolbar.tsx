@@ -1,4 +1,4 @@
-import { CHButton, CHLink, SearchIcon } from "@/common";
+import { CHButton, CHLink, SearchIcon } from "@/components/common";
 import { FilterDropdown } from "./FilterDropdown";
 import type { Tag } from "../../types";
 

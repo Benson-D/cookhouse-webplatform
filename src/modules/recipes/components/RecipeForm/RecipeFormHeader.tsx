@@ -2,7 +2,7 @@
 
 import { useFormContext } from "react-hook-form";
 import type { RecipeFormInput, RecipeFormValues } from "../../recipe-form.schema";
-import { CHTextInput } from "@/common";
+import { CHTextInput } from "@/components/common";
 
 /** Title and the one field that exists from the very first render: the name. */
 export function RecipeFormHeader({ isEditing }: { isEditing: boolean }) {
